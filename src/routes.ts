@@ -7,6 +7,7 @@ export interface AppRoute {
     name: string;
     element: React.ComponentType;
     children?: AppRoute[];
+    title?: string;
 }
 
 export const appRoutes: AppRoute[] = [
@@ -14,6 +15,7 @@ export const appRoutes: AppRoute[] = [
         path: '/',
         name: 'Home',
         element: Home,
+        title: 'Home',
     },
     {
         path: "/tutorials",
@@ -24,6 +26,7 @@ export const appRoutes: AppRoute[] = [
                 path: "animated-tabs-react-tailwind",
                 name: "Animated Tabs React Tailwind",
                 element: AnimatedTabsReactTailwind,
+                title: "Animated Tabs with React, Tailwind, and Framer Motion",
             },
         ],
     },
