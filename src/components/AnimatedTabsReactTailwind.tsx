@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect, type RefObject, type JSX } from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 /** Represents a single tab’s structure */
 interface TabData {
