@@ -58,12 +58,12 @@ function Home() {
         transition={{ duration: 0.8, ease: [0.25, 0.1, 0.25, 1] }}
       >
         <motion.a
-          href="https://khantloonthu.vercel.app/"
+          href="https://khantloonthu.vercel.app/articles"
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-4 border border-[#080808] bg-[#080808] focus:outline-none focus:ring focus:ring-indigo-800 text-slate-200"
         >
-          View Portfolio
+          View Articles
         </motion.a>
       </motion.div>
     </motion.div>
